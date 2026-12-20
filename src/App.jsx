@@ -1,28 +1,40 @@
+import React, { useEffect } from "react";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import HeroBackground from "./components/HeroBackground";
-import TeamSection from "./components/TeamSection";
-import ServicesSection from "./components/ServicesSection";
 import Footer from "./components/Footer";
+import Home from "./pages/Home";
+import About from "./pages/About";
+// import Portfolio from "./pages/Portfolio";
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white text-[#2C3524] overflow-x-hidden">
-      {/* بخش ۱: Hero همراه با پس‌زمینه انیمیشن‌دار */}
-      <div className="relative overflow-hidden">
-        <HeroBackground />
-        <Navbar />
-        <Hero />
+    <BrowserRouter>
+      <ScrollToTop />
+      <div className="min-h-screen bg-white text-[#2C3524] flex flex-col justify-between overflow-x-hidden relative">
+        {/* قرار دادن Navbar به صورت شناور روی بنر در همه صفحات */}
+        <div className="absolute top-0 left-0 right-0 z-40">
+          <Navbar />
+        </div>
+
+        {/* محتوای صفحات */}
+        <main className="flex-grow">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            {/* <Route path="/portfolio" element={<Portfolio />} /> */}
+          </Routes>
+        </main>
+
+        <Footer />
       </div>
-
-      {/* بخش ۲: اسلایدر معرفی اعضای تیم و بنیان‌گذار */}
-      <TeamSection />
-
-      {/* بخش ۳: کارت‌های خدمات (What We Do) */}
-      <ServicesSection />
-
-      {/* بخش ۴: باکس تماس و فوتر موج‌دار */}
-      <Footer />
-    </div>
+    </BrowserRouter>
   );
 }
