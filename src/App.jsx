@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import HeroBackground from "./components/HeroBackground";
 import TeamSection from "./components/TeamSection";
 import ServicesSection from "./components/ServicesSection";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
@@ -19,6 +20,9 @@ export default function App() {
 
       {/* بخش ۳: کارت‌های خدمات (What We Do) */}
       <ServicesSection />
+
+      {/* بخش ۴: باکس تماس و فوتر موج‌دار */}
+      <Footer />
     </div>
   );
 }
