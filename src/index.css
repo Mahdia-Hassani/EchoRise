@@ -1,13 +1,61 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream: #f9f6f0;
-  --color-sand: #efe6d5;
-  --color-olive: #5f6f4e;
-  --color-oliveDark: #4a573c;
-  --color-brownEarth: #7a543e;
+  --color-olive: #68794e;
+  --color-oliveDark: #54633e;
+  --color-brownEarth: #7e5942;
+  --color-creamLight: #faf4e8;
+  --color-sandWarm: #ead7b7;
 
-  --font-script: "Caveat", cursive;
-  --font-serifTitle: "Cormorant Garamond", serif;
-  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-script: "Alex Brush", cursive;
+  --font-cinzel: "Cinzel", serif;
+  --font-sans: "Poppins", sans-serif;
+}
+
+/* حرکت شناور دایره بزرگ */
+@keyframes floatLarge {
+  0%,
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(35px, -25px) scale(1.04);
+  }
+}
+
+/* حرکت شناور دایره متوسط */
+@keyframes floatMedium {
+  0%,
+  100% {
+    transform: translate(0px, 0px);
+  }
+  33% {
+    transform: translate(-30px, 20px);
+  }
+  66% {
+    transform: translate(20px, 30px);
+  }
+}
+
+/* حرکت شناور دایره‌های کوچک */
+@keyframes floatSmall {
+  0%,
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(-25px, -35px) scale(1.08);
+  }
+}
+
+.animate-circle-lg {
+  animation: floatLarge 14s ease-in-out infinite;
+}
+
+.animate-circle-md {
+  animation: floatMedium 11s ease-in-out infinite;
+}
+
+.animate-circle-sm {
+  animation: floatSmall 8s ease-in-out infinite;
 }
