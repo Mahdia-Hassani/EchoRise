@@ -4,8 +4,8 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
+// import Portfolio from "./pages/Portfolio";
 
-// اسکرول خودکار به بالای صفحه هنگام تغییر مسیر
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -18,19 +18,21 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div className="min-h-screen bg-white text-[#2C3524] flex flex-col justify-between overflow-x-hidden">
-        {/* منوی بالا در همه صفحات ثابت است */}
-        <Navbar />
+      <div className="min-h-screen bg-white text-[#2C3524] flex flex-col justify-between overflow-x-hidden relative">
+        {/* قرار دادن Navbar به صورت شناور روی بنر در همه صفحات */}
+        <div className="absolute top-0 left-0 right-0 z-40">
+          <Navbar />
+        </div>
 
-        {/* محتوای متغیر هر صفحه */}
+        {/* محتوای صفحات */}
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
+            {/* <Route path="/portfolio" element={<Portfolio />} /> */}
           </Routes>
         </main>
 
-        {/* فوتر در همه صفحات ثابت است */}
         <Footer />
       </div>
     </BrowserRouter>
