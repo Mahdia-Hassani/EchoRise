@@ -4,7 +4,8 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
-// import Portfolio from "./pages/Portfolio";
+import Services from "./pages/Services";
+// import Portfolio from './pages/Portfolio';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -19,16 +20,15 @@ export default function App() {
     <BrowserRouter>
       <ScrollToTop />
       <div className="min-h-screen bg-white text-[#2C3524] flex flex-col justify-between overflow-x-hidden relative">
-        {/* قرار دادن Navbar به صورت شناور روی بنر در همه صفحات */}
         <div className="absolute top-0 left-0 right-0 z-40">
           <Navbar />
         </div>
 
-        {/* محتوای صفحات */}
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
+            <Route path="/services" element={<Services />} />
             {/* <Route path="/portfolio" element={<Portfolio />} /> */}
           </Routes>
         </main>
