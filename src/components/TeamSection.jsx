@@ -5,23 +5,23 @@ const teamMembers = [
   {
     id: 0,
     heading: "MEET THE FOUNDER",
-    role: "FOUNDER & CREATIVE DIRECTOR",
+    role: "FOUNDER Mahnaz Haidary",
     bio: "Mahnaz Haidary is the founder and creative director of EchoRise. An education advocate, creative storyteller, and former Afghanistan U15- Women’s National Soccer Team goalkeeper, she is passionate about giving meaningful stories the visibility they deserve. Her experience in education advocacy, youth engagement, media production, and creative work inspired her to establish EchoRise as a platform for documenting the people, ideas, and initiatives shaping their communities.",
     image: "/member-1.jpg",
   },
   {
     id: 1,
-    heading: "MEET OUR CINEMATOGRAPHER",
-    role: "DIRECTOR OF PHOTOGRAPHY & EDITOR",
-    bio: "A dedicated visual storyteller specializing in cinematic camera work, natural lighting, and thoughtful editing. With a keen eye for authentic human emotion, he transforms raw moments into compelling visual narratives that connect deeply with audiences.",
-    image: "/member-2.jpg",
+    heading: "MEET THE CO-FOUNDER",
+    role: "CO-FOUNDER  MAHDIA HASSANI",
+    bio: "Mahdia Hassani is the co-founder of EchoRise, working closely on creative strategy, digital presence, and project coordination. Combining technical vision with a deep commitment to community storytelling, she helps transform meaningful ideas into structured visual narratives that connect with audiences locally and globally.",
+    image: "/member-3.jpg",
   },
   {
     id: 2,
-    heading: "MEET OUR PRODUCER",
-    role: "CREATIVE PRODUCER & SOUND DESIGNER",
-    bio: "Focused on bringing creative concepts from initial research to final production. By combining clear narrative structure with rich audio design, she ensures every voice is heard with clarity, respect, and lasting impact.",
-    image: "/member-3.jpg",
+    heading: "MEET OUR FILMMAKER",
+    role: "CINEMATOGRAPHER & FILMMAKER • KAMILA ALIZADA",
+    bio: "Kamila Alizada is the cinematographer and filmmaker at EchoRise, specializing in camera direction, natural lighting, and visual composition. With a keen eye for authentic human emotion, she captures raw, real-life moments and shapes them into compelling cinematic stories.",
+    image: "/member-2.jpg",
   },
 ];
 

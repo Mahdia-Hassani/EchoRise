@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { ArrowUpRight, Play } from "lucide-react";
 
 export default function ServicesSection() {
@@ -17,7 +18,6 @@ export default function ServicesSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-8 items-stretch">
           {/* کارت ۱: Documentary & Organizational Stories */}
           <div className="group relative overflow-hidden bg-gradient-to-br from-[#68794E] to-[#576740] text-white rounded-[32px] p-6 sm:p-7 flex flex-col justify-between min-h-[290px] shadow-[0_14px_34px_rgba(104,121,78,0.22)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_42px_rgba(104,121,78,0.32)]">
-            {/* دایره‌های شیشه‌ای هم‌رنگ داخل کارت */}
             <div className="animate-circle-lg absolute -top-10 -right-8 w-40 h-40 rounded-full bg-[#87996B]/30 border border-white/20 pointer-events-none" />
             <div
               className="animate-circle-md absolute bottom-10 -left-10 w-36 h-36 rounded-full bg-[#7A8C5E]/35 border border-white/25 pointer-events-none"
@@ -27,13 +27,13 @@ export default function ServicesSection() {
 
             {/* ردیف بالا */}
             <div className="relative z-10 flex items-start gap-3">
-              <a
-                href="#portfolio"
-                aria-label="Explore Documentary Stories"
+              <Link
+                to="/services"
+                aria-label="Learn more about Documentary Stories"
                 className="w-10 h-10 rounded-full bg-[#FAF4E8] text-[#68794E] flex items-center justify-center shrink-0 shadow-sm transition-transform duration-300 group-hover:rotate-45"
               >
                 <ArrowUpRight size={20} strokeWidth={2.4} />
-              </a>
+              </Link>
               <h3 className="font-semibold text-base sm:text-[17px] leading-snug text-center flex-1 pr-4 pt-0.5">
                 Documentary & Organizational Stories
               </h3>
@@ -45,19 +45,18 @@ export default function ServicesSection() {
               visual stories that communicate their work and purpose.
             </p>
 
-            {/* نوار کپسولی سفید با متن و آیکون کاربردی */}
-            <a
-              href="#portfolio"
+            {/* دکمه کپسولی سفید -> اتصال به صفحه Portfolio */}
+            <Link
+              to="/portfolio"
               className="relative z-10 h-10 w-full bg-[#FAF4E8] hover:bg-white text-[#54633E] rounded-full shadow-inner flex items-center justify-center gap-2 text-xs font-semibold tracking-wider uppercase transition-colors"
             >
               <Play size={13} className="fill-[#54633E]" />
               <span>Explore Documentaries</span>
-            </a>
+            </Link>
           </div>
 
           {/* کارت ۲: Personal & Entrepreneur Stories */}
           <div className="group relative overflow-hidden bg-gradient-to-br from-[#7E5942] to-[#6B4A35] text-white rounded-[32px] p-6 sm:p-7 flex flex-col justify-between min-h-[290px] shadow-[0_14px_34px_rgba(126,89,66,0.22)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_42px_rgba(126,89,66,0.32)]">
-            {/* دایره‌های شیشه‌ای هم‌رنگ داخل کارت */}
             <div className="animate-circle-md absolute top-8 -right-8 w-36 h-36 rounded-full bg-[#9E755B]/30 border border-white/25 pointer-events-none" />
             <div
               className="animate-circle-lg absolute -bottom-10 left-8 w-40 h-40 rounded-full bg-[#966D53]/30 border border-white/20 pointer-events-none"
@@ -65,14 +64,14 @@ export default function ServicesSection() {
             />
             <div className="animate-circle-sm absolute top-1/3 left-4 w-20 h-20 rounded-full bg-white/10 border border-white/20 pointer-events-none" />
 
-            {/* نوار کپسولی سفید با متن و آیکون کاربردی در بالا */}
-            <a
-              href="#portfolio"
+            {/* دکمه کپسولی سفید -> اتصال به صفحه Portfolio */}
+            <Link
+              to="/portfolio"
               className="relative z-10 h-10 w-full bg-[#FAF4E8] hover:bg-white text-[#7E5942] rounded-full shadow-inner flex items-center justify-center gap-2 text-xs font-semibold tracking-wider uppercase transition-colors"
             >
               <Play size={13} className="fill-[#7E5942]" />
               <span>Watch Personal Stories</span>
-            </a>
+            </Link>
 
             {/* عنوان و متن وسط کارت */}
             <div className="relative z-10 my-5 text-center px-2">
@@ -87,19 +86,18 @@ export default function ServicesSection() {
 
             {/* ردیف پایین */}
             <div className="relative z-10 flex items-center justify-start">
-              <a
-                href="#portfolio"
-                aria-label="Explore Personal Stories"
+              <Link
+                to="/services"
+                aria-label="Learn more about Personal Stories"
                 className="w-10 h-10 rounded-full bg-[#FAF4E8] text-[#7E5942] flex items-center justify-center shrink-0 shadow-sm transition-transform duration-300 group-hover:rotate-45"
               >
                 <ArrowUpRight size={20} strokeWidth={2.4} />
-              </a>
+              </Link>
             </div>
           </div>
 
           {/* کارت ۳: Brand & Business Stories */}
           <div className="group relative overflow-hidden bg-gradient-to-br from-[#68794E] to-[#576740] text-white rounded-[32px] p-6 sm:p-7 flex flex-col justify-between min-h-[290px] shadow-[0_14px_34px_rgba(104,121,78,0.22)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_42px_rgba(104,121,78,0.32)]">
-            {/* دایره‌های شیشه‌ای هم‌رنگ داخل کارت */}
             <div className="animate-circle-lg absolute -bottom-10 -right-8 w-40 h-40 rounded-full bg-[#87996B]/30 border border-white/20 pointer-events-none" />
             <div
               className="animate-circle-sm absolute top-12 -left-8 w-32 h-32 rounded-full bg-[#7A8C5E]/35 border border-white/25 pointer-events-none"
@@ -109,13 +107,13 @@ export default function ServicesSection() {
 
             {/* ردیف بالا */}
             <div className="relative z-10 flex items-start gap-3">
-              <a
-                href="#portfolio"
-                aria-label="Explore Brand Stories"
+              <Link
+                to="/services"
+                aria-label="Learn more about Brand Stories"
                 className="w-10 h-10 rounded-full bg-[#FAF4E8] text-[#68794E] flex items-center justify-center shrink-0 shadow-sm transition-transform duration-300 group-hover:rotate-45"
               >
                 <ArrowUpRight size={20} strokeWidth={2.4} />
-              </a>
+              </Link>
               <h3 className="font-semibold text-base sm:text-[17px] leading-snug text-center flex-1 pr-4 pt-0.5">
                 Brand & Business Stories
               </h3>
@@ -127,18 +125,18 @@ export default function ServicesSection() {
               products, and services through engaging visual content.
             </p>
 
-            {/* نوار کپسولی سفید با متن و آیکون کاربردی */}
-            <a
-              href="#portfolio"
+            {/* دکمه کپسولی سفید -> اتصال به صفحه Portfolio */}
+            <Link
+              to="/portfolio"
               className="relative z-10 h-10 w-full bg-[#FAF4E8] hover:bg-white text-[#54633E] rounded-full shadow-inner flex items-center justify-center gap-2 text-xs font-semibold tracking-wider uppercase transition-colors"
             >
               <Play size={13} className="fill-[#54633E]" />
               <span>View Brand Stories</span>
-            </a>
+            </Link>
           </div>
         </div>
 
-        {/* فلش دو رنگ (نصف سبز، نصف قهوه‌ای) */}
+        {/* فلش دو رنگ رو به پایین (اسکرول نرم به بخش تماس فوتر) */}
         <div className="flex justify-center mt-12 sm:mt-14">
           <a
             href="#contact"

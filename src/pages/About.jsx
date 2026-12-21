@@ -46,7 +46,7 @@ const teamMembers = [
     id: 0,
     name: "Mahnaz Haidary",
     role: "Founder & Creative Director",
-    tag: "Vision & Direction",
+    tag: "Founder",
     bio: "Mahnaz Haidary is the founder and creative director of EchoRise. An education advocate, creative storyteller, and former Afghanistan U15 Women’s National Soccer Team goalkeeper, she is passionate about giving meaningful stories the visibility they deserve.",
     quote: "Every meaningful story deserves to be seen, heard, and remembered.",
     image: "/member-1.jpg",
@@ -54,28 +54,27 @@ const teamMembers = [
   },
   {
     id: 1,
-    name: "Cinematographer",
-    role: "Director of Photography & Editor",
-    tag: "Visuals & Color",
-    bio: "Specializing in cinematic framing, natural lighting, and rhythmic editing. With a sharp eye for human emotion, he turns raw documentary footage into deeply moving visual narratives.",
+    name: "Mahdia Hassani",
+    role: "Co-Founder",
+    tag: "Co-Founder",
+    bio: "Mahdia Hassani is the co-founder of EchoRise, leading creative strategy, project coordination, and digital storytelling. She is dedicated to building platforms that amplify authentic voices and turn meaningful visions into lasting impact.",
     quote:
-      "Great visuals make the audience feel like they were right there in the moment.",
-    image: "/member-2.jpg",
+      "When purposeful ideas are paired with thoughtful storytelling, they create ripples that inspire real change.",
+    image: "/member-3.jpg",
     badgeColor: "bg-[#7E5942]",
   },
   {
     id: 2,
-    name: "Creative Producer",
-    role: "Producer & Sound Designer",
-    tag: "Story & Sound",
-    bio: "Guiding projects from early research to final sound mix. By weaving clear narrative structure with immersive audio landscapes, she ensures every voice resonates with clarity and warmth.",
+    name: "Kamila Alizada",
+    role: "Cinematographer & Filmmaker",
+    tag: "Filmmaker",
+    bio: "Kamila Alizada is the cinematographer and filmmaker at EchoRise, specializing in camera work, natural lighting, and visual storytelling. Through her lens, everyday resilience and human moments become deeply moving cinema.",
     quote:
-      "When authentic voices meet thoughtful sound, a simple story creates lasting impact.",
-    image: "/member-3.jpg",
+      "Great visuals do not just show what happened; they make the audience feel like they were right there in the moment.",
+    image: "/member-2.jpg",
     badgeColor: "bg-[#54633E]",
   },
 ];
-
 export default function About() {
   const [activeValue, setActiveValue] = useState(0);
   const [expandedMember, setExpandedMember] = useState(0);

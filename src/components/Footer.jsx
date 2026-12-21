@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { Mail, CheckCircle2 } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Mail, CheckCircle2, ArrowRight } from "lucide-react";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -48,8 +49,15 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter email address"
-                  className="w-full pl-11 pr-5 py-3 rounded-full bg-[#FAF4E8] text-[#2C3524] text-xs sm:text-sm placeholder:text-[#656C5C] focus:outline-none focus:ring-2 focus:ring-white shadow-sm"
+                  className="w-full pl-11 pr-12 py-3 rounded-full bg-[#FAF4E8] text-[#2C3524] text-xs sm:text-sm placeholder:text-[#656C5C] focus:outline-none focus:ring-2 focus:ring-white shadow-sm"
                 />
+                <button
+                  type="submit"
+                  aria-label="Submit email"
+                  className="absolute right-2 w-8 h-8 rounded-full bg-[#68794E] text-white flex items-center justify-center hover:bg-[#566540] transition"
+                >
+                  <ArrowRight size={15} />
+                </button>
               </div>
             )}
           </form>
@@ -90,7 +98,6 @@ export default function Footer() {
 
             {/* فقط ۳ آیکون واقعی: LinkedIn, Instagram, WhatsApp */}
             <div className="flex items-center gap-3">
-              {/* LinkedIn Icon */}
               <a
                 href="#linkedin"
                 aria-label="LinkedIn"
@@ -101,7 +108,6 @@ export default function Footer() {
                 </svg>
               </a>
 
-              {/* Instagram Icon */}
               <a
                 href="#instagram"
                 aria-label="Instagram"
@@ -112,7 +118,6 @@ export default function Footer() {
                 </svg>
               </a>
 
-              {/* WhatsApp Icon */}
               <a
                 href="#whatsapp"
                 aria-label="WhatsApp"
@@ -132,36 +137,39 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* ستون راست: لینک‌های منوی سایت */}
+          {/* ستون راست: لینک‌های واقعی صفحات سایت */}
           <div className="md:col-span-4 flex justify-center md:justify-end text-xs sm:text-[13px] tracking-wider font-medium text-[#FAF4E8]">
             <ul className="space-y-3 text-center md:text-left">
               <li>
-                <a href="#home" className="hover:text-[#EAD2AA] transition">
+                <Link to="/" className="hover:text-[#EAD2AA] transition">
                   HOME
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#about" className="hover:text-[#EAD2AA] transition">
+                <Link to="/about" className="hover:text-[#EAD2AA] transition">
                   ABOUT US
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="hover:text-[#EAD2AA] transition">
+                <Link
+                  to="/services"
+                  className="hover:text-[#EAD2AA] transition"
+                >
                   SERVICES
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#portfolio"
+                <Link
+                  to="/portfolio"
                   className="hover:text-[#EAD2AA] transition"
                 >
                   PORTFOLIO
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#contact" className="hover:text-[#EAD2AA] transition">
+                <Link to="/support" className="hover:text-[#EAD2AA] transition">
                   SUPPORT US
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

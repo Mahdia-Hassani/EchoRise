@@ -7,7 +7,7 @@ import ServicesSection from "../components/ServicesSection";
 export default function Home() {
   return (
     <>
-      <div className="relative overflow-hidden -mt-28 pt-28">
+      <div className="relative overflow-hidden pt-28 sm:pt-32">
         <HeroBackground />
         <Hero />
       </div>
