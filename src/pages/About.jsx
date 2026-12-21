@@ -7,6 +7,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import PageHero from "../components/PageHero";
 
 const valuesData = [
   {
@@ -75,6 +76,7 @@ const teamMembers = [
     badgeColor: "bg-[#54633E]",
   },
 ];
+
 export default function About() {
   const [activeValue, setActiveValue] = useState(0);
   const [expandedMember, setExpandedMember] = useState(0);
@@ -84,42 +86,13 @@ export default function About() {
 
   return (
     <div className="bg-white text-[#2C3524] overflow-x-hidden">
-      {/* بخش ۱: بنر بالای صفحه */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F5E6CA] via-[#EAD2AA] to-[#DEC08F] pt-36 sm:pt-44 pb-24 sm:pb-32">
-        <div className="animate-circle-lg absolute -top-16 -left-16 w-64 h-64 sm:w-[420px] sm:h-[420px] rounded-full bg-white/30 backdrop-blur-md border border-white/40 pointer-events-none" />
-        <div className="animate-circle-md absolute bottom-8 right-[6%] w-52 h-52 sm:w-76 sm:h-76 rounded-full bg-[#D4B37D]/45 backdrop-blur-md border border-white/35 pointer-events-none" />
-        <div className="animate-circle-sm absolute top-1/3 left-[42%] w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-white/35 backdrop-blur-sm border border-white/50 pointer-events-none" />
-
-        <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center">
-          <p className="text-xs sm:text-sm md:text-base font-semibold tracking-[0.22em] text-[#7E5942] uppercase mb-3">
-            OUR STORY & VISION
-          </p>
-
-          <h1 className="font-cinzel text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold text-[#3E4732] tracking-[0.12em] sm:tracking-[0.16em] uppercase mb-5 leading-tight">
-            About EchoRise
-          </h1>
-
-          <p className="text-base sm:text-lg md:text-xl text-[#3E4536] max-w-2xl mx-auto leading-relaxed px-2">
-            A visual storytelling collective turning lived experiences,
-            grassroots initiatives, and bold ideas into cinema that moves
-            people.
-          </p>
-        </div>
-
-        {/* برش موج‌دار پایین بنر */}
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
-          <svg
-            className="relative block w-full h-12 sm:h-22"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M0,45 C320,135 480,0 750,65 C980,115 1100,40 1200,55 L1200,120 L0,120 Z"
-              fill="#FFFFFF"
-            />
-          </svg>
-        </div>
-      </section>
+      {/* بخش ۱: بنر یکپارچه هماهنگ با صفحه اصلی */}
+      <PageHero
+        firstWord="About"
+        secondWord="EchoRise"
+        tagline="Our Story, Vision & Creative Collective"
+        description="A visual storytelling platform turning lived experiences, grassroots initiatives, and bold ideas into cinema that moves people."
+      />
 
       {/* بخش ۲: داستان شکل‌گیری */}
       <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 py-14 sm:py-22">
@@ -322,7 +295,6 @@ export default function About() {
                     : "lg:flex-1 bg-[#E6D5B8] h-56 sm:h-64 lg:h-full"
                 }`}
               >
-                {/* تصویر عضو تیم با مسیر اصلاح‌شده و تمرکز روی چهره */}
                 <img
                   src={member.image}
                   alt={member.name}
@@ -333,7 +305,6 @@ export default function About() {
                   }`}
                 />
 
-                {/* گرادیان تیره پایین کارت برای خوانایی متن */}
                 <div
                   className={`absolute inset-0 transition-opacity duration-500 ${
                     isExpanded
@@ -342,7 +313,6 @@ export default function About() {
                   }`}
                 />
 
-                {/* تگ بالای کارت */}
                 <div className="relative z-10 p-5 flex items-center justify-between">
                   <span
                     className={`px-3.5 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase text-white shadow-sm ${member.badgeColor}`}
@@ -382,7 +352,6 @@ export default function About() {
                   )}
                 </div>
 
-                {/* محتوای پایین کارت */}
                 <div className="absolute bottom-0 left-0 right-0 z-10 p-5 sm:p-7 text-white">
                   <p className="text-[10px] sm:text-[11px] font-medium tracking-[0.16em] text-[#EAD2AA] uppercase">
                     {member.role}

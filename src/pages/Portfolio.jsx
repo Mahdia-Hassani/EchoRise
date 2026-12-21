@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Play, X, Film, Calendar, MapPin } from "lucide-react";
+import PageHero from "../components/PageHero";
 
 const portfolioProjects = [
   {
@@ -97,50 +98,21 @@ export default function Portfolio() {
 
   return (
     <div className="bg-white text-[#2C3524] overflow-x-hidden">
-      {/* ================= بخش ۱: بنر بالای صفحه ================= */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F5E6CA] via-[#EAD2AA] to-[#DEC08F] pt-36 sm:pt-44 pb-24 sm:pb-32">
-        <div className="animate-circle-lg absolute -top-16 -left-16 w-64 h-64 sm:w-[420px] sm:h-[420px] rounded-full bg-white/30 backdrop-blur-md border border-white/40 pointer-events-none" />
-        <div className="animate-circle-md absolute bottom-8 right-[6%] w-52 h-52 sm:w-76 sm:h-76 rounded-full bg-[#D4B37D]/45 backdrop-blur-md border border-white/35 pointer-events-none" />
-        <div className="animate-circle-sm absolute top-1/3 left-[40%] w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-white/35 backdrop-blur-sm border border-white/50 pointer-events-none" />
+      {/* بنر یکپارچه هماهنگ با صفحه اصلی */}
+      <PageHero
+        firstWord="Our"
+        secondWord="Portfolio"
+        tagline="Selected Films, Portraits & Brand Stories"
+        description="Explore our collection of visual stories crafted with heart, authenticity, and cinematic precision."
+      />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center">
-          <p className="text-xs sm:text-sm md:text-base font-semibold tracking-[0.22em] text-[#7E5942] uppercase mb-3">
-            OUR SELECTED WORK
-          </p>
-
-          <h1 className="font-cinzel text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold text-[#3E4732] tracking-[0.12em] sm:tracking-[0.16em] uppercase mb-5 leading-tight">
-            Portfolio
-          </h1>
-
-          <p className="text-base sm:text-lg md:text-xl text-[#3E4536] max-w-2xl mx-auto leading-relaxed px-2">
-            Explore our collection of documentaries, personal portraits, and
-            brand films crafted with heart and cinematic precision.
-          </p>
-        </div>
-
-        {/* برش موج‌دار پایین بنر */}
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
-          <svg
-            className="relative block w-full h-12 sm:h-22"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M0,45 C320,135 480,0 750,65 C980,115 1100,40 1200,55 L1200,120 L0,120 Z"
-              fill="#FFFFFF"
-            />
-          </svg>
-        </div>
-      </section>
-
-      {/* ================= بخش ۲: فیلم ویژه (Featured Story) در حالت All ================= */}
+      {/* فیلم ویژه (Featured Story) در حالت All */}
       {selectedCategory === "All" && featuredProject && (
         <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 pt-12 sm:pt-16">
           <div
             onClick={() => setActiveVideo(featuredProject)}
             className="group relative overflow-hidden rounded-[36px] bg-[#2C3524] text-white shadow-2xl cursor-pointer grid grid-cols-1 lg:grid-cols-12 border-2 border-[#EAD7B7]/60"
           >
-            {/* تصویر کاور بزرگ */}
             <div className="lg:col-span-7 relative h-72 sm:h-96 lg:h-[420px] overflow-hidden">
               <img
                 src={featuredProject.thumbnail}
@@ -157,7 +129,6 @@ export default function Portfolio() {
               </span>
             </div>
 
-            {/* توضیحات فیلم ویژه */}
             <div className="lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between bg-gradient-to-br from-[#68794E] to-[#52613C]">
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center gap-3 text-xs text-[#EAD2AA] font-medium">
@@ -192,9 +163,8 @@ export default function Portfolio() {
         </section>
       )}
 
-      {/* ================= بخش ۳: فیلتر دسته‌بندی‌ها و گالری ویدیوها ================= */}
+      {/* فیلتر دسته‌بندی‌ها و گالری ویدیوها */}
       <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 py-14 sm:py-20">
-        {/* دکمه‌های فیلتر */}
         <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-12">
           {categories.map((category) => (
             <button
@@ -211,7 +181,6 @@ export default function Portfolio() {
           ))}
         </div>
 
-        {/* گرید پروژه‌ها */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
             <div
@@ -219,7 +188,6 @@ export default function Portfolio() {
               onClick={() => setActiveVideo(project)}
               className="group bg-[#FAF5EC] rounded-[30px] overflow-hidden border border-[#EAD7B7]/80 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-between"
             >
-              {/* تصویر کاور */}
               <div className="relative h-60 overflow-hidden bg-[#D8D2C5]">
                 <img
                   src={project.thumbnail}
@@ -232,7 +200,6 @@ export default function Portfolio() {
                   </div>
                 </div>
 
-                {/* تگ دسته‌بندی و مدت زمان */}
                 <span
                   className={`absolute top-4 left-4 px-3.5 py-1 rounded-full text-white text-[11px] font-semibold tracking-wider uppercase ${
                     project.category === "Personal"
@@ -247,7 +214,6 @@ export default function Portfolio() {
                 </span>
               </div>
 
-              {/* توضیحات کارت */}
               <div className="p-6 flex-grow flex flex-col justify-between">
                 <div>
                   <h3 className="text-lg sm:text-xl font-bold text-[#2C3524] group-hover:text-[#68794E] transition-colors mb-2">
@@ -272,7 +238,7 @@ export default function Portfolio() {
         </div>
       </section>
 
-      {/* ================= پنجره پخش سینمایی ویدیو (Video Modal) ================= */}
+      {/* پنجره پخش سینمایی ویدیو */}
       {activeVideo && (
         <div
           onClick={() => setActiveVideo(null)}
@@ -282,7 +248,6 @@ export default function Portfolio() {
             onClick={(e) => e.stopPropagation()}
             className="bg-[#FAF4E8] rounded-[28px] overflow-hidden max-w-4xl w-full shadow-2xl border border-white/20 animate-text-fade"
           >
-            {/* هدر مودال */}
             <div className="px-6 py-4 flex items-center justify-between border-b border-[#EAD7B7]">
               <div>
                 <span className="text-[11px] font-bold uppercase tracking-widest text-[#7E5942]">
@@ -301,7 +266,6 @@ export default function Portfolio() {
               </button>
             </div>
 
-            {/* قاب پخش ویدیو */}
             <div className="aspect-video w-full bg-black">
               <iframe
                 src={activeVideo.videoUrl}

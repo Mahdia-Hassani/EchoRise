@@ -8,6 +8,7 @@ import {
   UserCheck,
   Briefcase,
 } from "lucide-react";
+import PageHero from "../components/PageHero";
 
 const servicesList = [
   {
@@ -110,44 +111,15 @@ export default function Services() {
 
   return (
     <div className="bg-white text-[#2C3524] overflow-x-hidden">
-      {/* ================= بخش ۱: بنر بالای صفحه ================= */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F5E6CA] via-[#EAD2AA] to-[#DEC08F] pt-36 sm:pt-44 pb-24 sm:pb-32">
-        <div className="animate-circle-lg absolute -top-16 right-[6%] w-64 h-64 sm:w-[400px] sm:h-[400px] rounded-full bg-white/30 backdrop-blur-md border border-white/40 pointer-events-none" />
-        <div className="animate-circle-md absolute bottom-8 -left-12 w-56 h-56 sm:w-80 sm:h-80 rounded-full bg-[#D4B37D]/45 backdrop-blur-md border border-white/35 pointer-events-none" />
-        <div className="animate-circle-sm absolute top-1/3 left-[35%] w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-white/35 backdrop-blur-sm border border-white/50 pointer-events-none" />
+      {/* بنر یکپارچه هماهنگ با صفحه اصلی */}
+      <PageHero
+        firstWord="Our"
+        secondWord="Services"
+        tagline="Cinematic Storytelling Tailored To Your Purpose"
+        description="From community documentaries to personal portraits and brand films, we bring meaningful ideas to life on screen."
+      />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center">
-          <p className="text-xs sm:text-sm md:text-base font-semibold tracking-[0.22em] text-[#7E5942] uppercase mb-3">
-            WHAT WE OFFER
-          </p>
-
-          <h1 className="font-cinzel text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold text-[#3E4732] tracking-[0.12em] sm:tracking-[0.16em] uppercase mb-5 leading-tight">
-            Our Services
-          </h1>
-
-          <p className="text-base sm:text-lg md:text-xl text-[#3E4536] max-w-2xl mx-auto leading-relaxed px-2">
-            Tailored visual storytelling crafted to help individuals, creative
-            brands, and organizations communicate their purpose with clarity and
-            emotion.
-          </p>
-        </div>
-
-        {/* برش موج‌دار پایین بنر */}
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
-          <svg
-            className="relative block w-full h-12 sm:h-22"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M0,45 C320,135 480,0 750,65 C980,115 1100,40 1200,55 L1200,120 L0,120 Z"
-              fill="#FFFFFF"
-            />
-          </svg>
-        </div>
-      </section>
-
-      {/* ================= بخش ۲: معرفی عمیق ۳ خدمت اصلی (چیدمان زیگزاگی) ================= */}
+      {/* معرفی عمیق ۳ خدمت اصلی (چیدمان زیگزاگی) */}
       <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 py-14 sm:py-24 space-y-20 sm:space-y-28">
         {servicesList.map((service, index) => {
           const isReversed = index % 2 === 1;
@@ -159,7 +131,6 @@ export default function Services() {
               key={service.id}
               className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center"
             >
-              {/* ستون تصویر با قاب گوشه‌گرد و بج شماره */}
               <div
                 className={`lg:col-span-5 flex justify-center ${
                   isReversed ? "lg:order-2" : "lg:order-1"
@@ -174,7 +145,6 @@ export default function Services() {
                     />
                   </div>
 
-                  {/* بج شماره شناور */}
                   <div
                     className={`absolute -bottom-5 ${
                       isReversed ? "-left-4 sm:-left-6" : "-right-4 sm:-right-6"
@@ -193,7 +163,6 @@ export default function Services() {
                 </div>
               </div>
 
-              {/* ستون توضیحات و موارد تحویلی */}
               <div
                 className={`lg:col-span-7 space-y-5 text-left ${
                   isReversed ? "lg:order-1" : "lg:order-2"
@@ -212,7 +181,6 @@ export default function Services() {
                   {service.description}
                 </p>
 
-                {/* لیست موارد تحویلی (What's Included) */}
                 <div className="bg-[#FAF5EC] rounded-[26px] p-5 sm:p-6 border border-[#EAD7B7]/80 space-y-3">
                   <p className="text-xs font-bold tracking-wider uppercase text-[#4F5841]">
                     What’s Included:
@@ -235,7 +203,6 @@ export default function Services() {
                   </ul>
                 </div>
 
-                {/* دکمه سفارش این خدمت */}
                 <div className="pt-2">
                   <Link
                     to="/support"
@@ -258,7 +225,7 @@ export default function Services() {
         })}
       </section>
 
-      {/* ================= بخش ۳: روند کاری ۴ مرحله‌ای (Our Creative Process) ================= */}
+      {/* روند کاری ۴ مرحله‌ای */}
       <section className="bg-gradient-to-b from-[#FAF5EC] via-[#F2E5D2] to-[#FAF5EC] py-16 sm:py-24">
         <div className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
@@ -299,7 +266,7 @@ export default function Services() {
         </div>
       </section>
 
-      {/* ================= بخش ۴: سوالات متداول (FAQ Accordion) ================= */}
+      {/* سوالات متداول */}
       <section className="max-w-4xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
         <div className="text-center mb-10 sm:mb-12">
           <p className="text-xs font-semibold tracking-[0.2em] text-[#7E5942] uppercase mb-1.5">

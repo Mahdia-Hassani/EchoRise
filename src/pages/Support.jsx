@@ -7,8 +7,8 @@ import {
   MapPin,
   Send,
   CheckCircle2,
-  Sparkles,
 } from "lucide-react";
+import PageHero from "../components/PageHero";
 
 const supportWays = [
   {
@@ -78,44 +78,15 @@ export default function Support() {
 
   return (
     <div className="bg-white text-[#2C3524] overflow-x-hidden">
-      {/* ================= بخش ۱: بنر بالای صفحه ================= */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F5E6CA] via-[#EAD2AA] to-[#DEC08F] pt-36 sm:pt-44 pb-24 sm:pb-32">
-        <div className="animate-circle-lg absolute -top-16 right-[8%] w-64 h-64 sm:w-[400px] sm:h-[400px] rounded-full bg-white/30 backdrop-blur-md border border-white/40 pointer-events-none" />
-        <div className="animate-circle-md absolute bottom-8 -left-12 w-56 h-56 sm:w-80 sm:h-80 rounded-full bg-[#D4B37D]/45 backdrop-blur-md border border-white/35 pointer-events-none" />
-        <div className="animate-circle-sm absolute top-1/3 left-[38%] w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-white/35 backdrop-blur-sm border border-white/50 pointer-events-none" />
+      {/* بنر یکپارچه هماهنگ با صفحه اصلی */}
+      <PageHero
+        firstWord="Support"
+        secondWord="Us"
+        tagline="Amplify Meaningful Voices Together"
+        description="Sponsor a community documentary, commission a film project, or partner with our team to help important stories rise."
+      />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center">
-          <p className="text-xs sm:text-sm md:text-base font-semibold tracking-[0.22em] text-[#7E5942] uppercase mb-3">
-            AMPLIFY VOICES TOGETHER
-          </p>
-
-          <h1 className="font-cinzel text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-semibold text-[#3E4732] tracking-[0.12em] sm:tracking-[0.16em] uppercase mb-5 leading-tight">
-            Support Us
-          </h1>
-
-          <p className="text-base sm:text-lg md:text-xl text-[#3E4536] max-w-2xl mx-auto leading-relaxed px-2">
-            Whether you sponsor a community documentary, commission a visual
-            story, or partner with our team, your support helps meaningful
-            voices rise.
-          </p>
-        </div>
-
-        {/* برش موج‌دار پایین بنر */}
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
-          <svg
-            className="relative block w-full h-12 sm:h-22"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M0,45 C320,135 480,0 750,65 C980,115 1100,40 1200,55 L1200,120 L0,120 Z"
-              fill="#FFFFFF"
-            />
-          </svg>
-        </div>
-      </section>
-
-      {/* ================= بخش ۲: ۳ روش حمایت و همکاری ================= */}
+      {/* ۳ روش حمایت و همکاری */}
       <section className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12 py-14 sm:py-20">
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
           <p className="text-xs font-semibold tracking-[0.2em] text-[#7E5942] uppercase mb-1.5">
@@ -140,7 +111,6 @@ export default function Support() {
                     : "bg-gradient-to-br from-[#7E5942] to-[#664633]"
                 }`}
               >
-                {/* حباب شیشه‌ای متحرک داخل کارت */}
                 <div className="animate-circle-lg absolute -top-10 -right-8 w-36 h-36 rounded-full bg-white/10 border border-white/20 pointer-events-none" />
 
                 <div className="relative z-10">
@@ -185,14 +155,13 @@ export default function Support() {
         </div>
       </section>
 
-      {/* ================= بخش ۳: فرم تعاملی ارتباط، حمایت و سفارش پروژه ================= */}
+      {/* فرم تعاملی ارتباط، حمایت و سفارش پروژه */}
       <section
         id="support-form"
         className="bg-gradient-to-b from-[#FAF5EC] via-[#F2E5D2] to-[#FAF5EC] py-16 sm:py-24"
       >
         <div className="max-w-6xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-            {/* ستون چپ: اطلاعات تماس و دعوت به همکاری */}
             <div className="lg:col-span-5 space-y-6 text-left">
               <div>
                 <p className="text-xs font-semibold tracking-[0.18em] text-[#7E5942] uppercase mb-1.5">
@@ -206,10 +175,9 @@ export default function Support() {
               <p className="text-sm sm:text-base text-[#3E4536] leading-relaxed">
                 Have a story idea, want to fund a community documentary, or
                 ready to book a shoot? Fill out the form and our team will
-                respond within 24–48 hours.
+                respond within 24 48 hours.
               </p>
 
-              {/* کارت‌های اطلاعات تماس مستقیم */}
               <div className="space-y-4 pt-2">
                 <div className="bg-white/90 rounded-2xl p-4 sm:p-5 border border-[#EAD7B7] flex items-center gap-4 shadow-xs">
                   <div className="w-11 h-11 rounded-full bg-[#68794E]/15 text-[#68794E] flex items-center justify-center shrink-0">
@@ -220,7 +188,7 @@ export default function Support() {
                       Email Us Directly
                     </p>
                     <p className="text-sm sm:text-base font-semibold text-[#2C3524]">
-                      hello@echorise.studio
+                      ms.hassani.mail@gmail.com
                     </p>
                   </div>
                 </div>
@@ -234,14 +202,13 @@ export default function Support() {
                       Based In
                     </p>
                     <p className="text-sm sm:text-base font-semibold text-[#2C3524]">
-                      Kabul, Afghanistan • Working Globally
+                      Kabul, Afghanistan
                     </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* ستون راست: باکس فرم ارسال پیام */}
             <div className="lg:col-span-7">
               <div className="bg-white rounded-[34px] p-7 sm:p-10 shadow-xl border border-[#EAD7B7]/80">
                 {isSubmitted ? (
@@ -278,7 +245,6 @@ export default function Support() {
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-5">
-                    {/* انتخاب موضوع همکاری */}
                     <div>
                       <label className="block text-xs font-bold uppercase tracking-wider text-[#4F5841] mb-2.5">
                         I would like to:
@@ -301,7 +267,6 @@ export default function Support() {
                       </div>
                     </div>
 
-                    {/* نام و ایمیل */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-xs font-semibold text-[#3E4536] mb-1.5">
@@ -334,7 +299,6 @@ export default function Support() {
                       </div>
                     </div>
 
-                    {/* نام سازمان یا پروژه (اختیاری) */}
                     <div>
                       <label className="block text-xs font-semibold text-[#3E4536] mb-1.5">
                         Organization / Brand Name (Optional)
@@ -349,7 +313,6 @@ export default function Support() {
                       />
                     </div>
 
-                    {/* متن پیام */}
                     <div>
                       <label className="block text-xs font-semibold text-[#3E4536] mb-1.5">
                         Tell Us About Your Story or Support *
@@ -365,7 +328,6 @@ export default function Support() {
                       />
                     </div>
 
-                    {/* دکمه ارسال */}
                     <button
                       type="submit"
                       className="w-full py-3.5 rounded-full bg-gradient-to-r from-[#68794E] to-[#7E5942] text-white text-sm font-semibold tracking-wide hover:opacity-95 transition shadow-md flex items-center justify-center gap-2 cursor-pointer"
